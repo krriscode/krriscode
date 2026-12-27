@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 
 
 <h1 align="center">Hi 👋, I'm Krishna Pratap</h1>
-<h3 align="center">Full Stack Developer | React.js • Express.js • SpringBoot</h3>
+<h3 align="center">Full Stack Developer | React.js • Java • Spring Boot</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=krriscode&label=Profile%20views&color=0e75b6&style=flat" alt="krriscode" />
@@ -34,7 +34,7 @@ Here are some ideas to get you started:
 
 ### 🎯 Objective
 
-Full Stack Developer with **4+ years** of experience in React.js, Express.js and Spring boot. Skilled in building responsive UIs, RESTful APIs, and managing MySQL/PostgreSQL databases.  
+Full Stack Developer with **4.9 + years** of experience in Java, Spring Boot, Microservices, React.js, and Microsoft Azure.. Skilled in building responsive UIs, RESTful APIs, and managing MySQL/PostgreSQL databases.  
 Seeking to contribute technical expertise and problem-solving skills to a **dynamic team** focused on impactful digital solutions.
 
 ---
